@@ -1,0 +1,98 @@
+<header class="bg-primary shadow-lg sticky top-0 z-10">
+  <div
+    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center"
+  >
+    <h1 class="text-3xl font-extrabold text-secondary tracking-wider">
+      El Rincón del Sabor
+    </h1>
+    <nav class="hidden md:flex space-x-6">
+      <a
+        href="/"
+        class="text-secondary hover:text-accent transition duration-300 font-medium"
+        >Inicio</a
+      >
+      <div class="group relative">
+        <p
+          class="text-secondary hover:text-accent transition duration-300 font-medium"
+        >
+          Crear
+        </p>
+        <ul
+          class="hidden absolute bg-primary shadow-lg group-hover:flex group-hover:flex-col"
+        >
+          <li class="p-4">
+            <a
+              href="/categorias"
+              class="text-secondary hover:text-accent transition duration-300 font-medium"
+            >
+              Categoría
+            </a>
+          </li>
+          <li class="p-4 border-t border-yellow-800">
+            <a
+              href="/menus"
+              class="text-secondary hover:text-accent transition duration-300 font-medium"
+            >
+              Menú
+            </a>
+          </li>
+        </ul>
+      </div>
+      <a
+        href="/pedidos"
+        class="text-secondary hover:text-accent transition duration-300 font-medium"
+        >Pedidos
+      </a>
+      <div
+        id="carrito"
+        class="relative hidden text-secondary hover:text-accent transition duration-300 font-medium"
+      >
+        <svg
+          class="w-6 h-6"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-1.1 5H19M7 13v8a2 2 0 002 2h10a2 2 0 002-2v-3"
+          ></path>
+        </svg>
+        <span
+          id="cantidad-pedidos"
+          class="absolute -top-2 -right-2 bg-accent text-primary text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center"
+          >0</span
+        >
+      </div>
+      <button
+        id="signup-button"
+        type="button"
+        class="flex items-center justify-center rounded-full transition duration-300 text-secondary hover:text-accent"
+        aria-label="User menu"
+      >
+        <svg
+          class="w-7 h-7"
+          data-slot="icon"
+          fill="none"
+          stroke-width="1.5"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982
+2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6
+0Z"
+          ></path>
+        </svg>
+      </button>
+    </nav>
+  </div>
+  <script type="module" src="/js/navbar.js"></script>
+</header>

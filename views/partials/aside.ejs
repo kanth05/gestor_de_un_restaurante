@@ -1,0 +1,42 @@
+<div
+  id="carrito-bar"
+  class="hidden absolute right-0 z-10 min-h-screen w-full flex"
+>
+  <div class="w-3/5 bg-black/50"></div>
+  <div
+    class="flex flex-col justify-between w-2/5 bg-card-bg border-8 border-primary p-6"
+  >
+    <div>
+      <div class="flex items-center justify-between border-b-2 border-primary">
+        <h2 class="font-semibold text-2xl text-primary">Carrito</h2>
+        <button
+          id="cerrar-carrito"
+          class="bg-transparent text-bold text-primary text-md"
+        >
+          X
+        </button>
+      </div>
+      <div class="flex flex-col items-start mt-6">
+        <h3 class="font-semibold text-lg text-primary">Menus:</h3>
+        <div class="w-full overflow-y-auto max-h-[75vh]" id="lista-menus"></div>
+      </div>
+    </div>
+    <div>
+      <div
+        class="w-full flex justify-between items-center border-t-2 border-primary mt-4 p-2"
+      >
+        <span class="text-lg font-bold text-black">Total:</span>
+        <span id="total-pedido" class="text-lg font-bold text-primary"
+          >0.00$</span
+        >
+      </div>
+      <button
+        id="btn-pagar"
+        class="w-full bg-primary text-secondary py-2 rounded-lg font-semibold hover:bg-primary/90 transition duration-300 shadow-md"
+      >
+        Pagar
+      </button>
+    </div>
+  </div>
+</div>
+<script src="/js/aside.js" type="module"></script>
